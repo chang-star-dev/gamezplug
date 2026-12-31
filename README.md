@@ -151,6 +151,7 @@ pages/<id>/          the sources of a page game (Canyon Glide 2.0, Lanyard Rush 
                      the card, built into games/<id>/data.txt (maintainers; framework/README.md, "Page games")
 templates/           starter games: arcade (catch things, every HUD component), grid (a tile puzzle), 3d (a lane runner),
                      rover (3D with groups, a follow camera and things to tap),
+                     walk (3D in first person: a stick, drag to look, two buttons),
                      voxel (3D: an island of blocks written as text), model (3D: a ship from data.txt over land as text),
                      platformer (bodies, a tile map, sprites), rules (a pushing puzzle as rules), story (interactive fiction)
                      board (three in a row against an opponent that thinks ahead), word (a daily word puzzle with a
